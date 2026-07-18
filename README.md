@@ -8,11 +8,11 @@ O objetivo deste projeto é explorar um conjunto de dados contendo os diálogos 
 
 ## 🛠️ Tecnologias utilizadas
 
-- Python
-- SQLite
-- SQL
-- Pandas
-- Matplotlib
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![SQLite](https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)
+
 
 ## 📊 Análises realizadas
 
@@ -38,14 +38,15 @@ Este projeto busca responder perguntas como:
 ## 📁 Estrutura do projeto
 friends-data-analysis/
 │
-├── main.py
-├── friends.db
+├── assets/
+│   ├── line-chart.png
+│   ├── pie-chart.png
+│   └── bar-chart.png
 ├── Friends.csv
-├── line-chart.png
-├── pie-chart.png
-├── bar-chart.png
-├── requirements.txt
+├── friends.db
+├── main.py
 ├── README.md
+├── requirements.txt
 └── .gitignore
 
 
@@ -72,15 +73,15 @@ python main.py
 
 ### Evolução das falas por temporada
 
-![Gráfico de Linha](line-chart.png)
+![Gráfico de Linha](assets/line-chart.png)
 
 ### Distribuição entre protagonistas
 
-![Gráfico de Pizza](pie-chart.png)
+![Gráfico de Pizza](assets/pie-chart.png)
 
 ### Comparativo das primeiras temporadas
 
-![Gráfico de Barras](bar-chart.png)
+![Gráfico de Barras](assets/bar-chart.png)
 
 ## 👩‍💻 Desenvolvido por
 
