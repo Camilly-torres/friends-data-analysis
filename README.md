@@ -79,9 +79,6 @@ python main.py
 
 ![Gráfico de Pizza](assets/pie-chart.png)
 
-### Comparativo das primeiras temporadas
-
-![Gráfico de Barras](assets/bar-chart.png)
 
 ## 👩‍💻 Desenvolvido por
 
